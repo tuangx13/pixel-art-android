@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">تأكيد</string>
+    <string name="cancel_dialog">إلغاء</string>
+    <string name="agree_dialog">موافقة</string>
+    <string name="add_record">إضافة سجل</string>
+    <string name="attention">انتباه</string>
+    <string name="select_language">اختر اللغة</string>
+    <string name="next">التالي</string>
+    <string name="play_now">العب الآن</string>
+    <string name="ok">موافق</string>
+    <string name="started">ابدأ</string>
+    <string name="skip">تخطي</string>
+    <string name="permission_denied">إذا لم تسمح بالمستوى، فلن تتمكن من استخدام هذه الخدمة. \n\nيرجى تفعيل الأذونات في [الإعدادات] > [الأذونات]</string>
+    <string name="enter_name">أدخل الاسم</string>
+    <string name="try_again">أعد المحاولة</string>
+    <string name="save">حفظ</string>
+    <string name="save_post">حفظ المنشور</string>
+    <string name="agree">موافق</string>
+    <string name="method_picking">طريقة الاختيار</string>
+    <string name="camera">الكاميرا</string>
+    <string name="gallery">المعرض</string>
+    <string name="not_selected_image">لم يتم تحديد صورة</string>
+    <string name="log_out">تسجيل الخروج</string>
+    <string name="choose_image">اختر صورة</string>
+    <string name="choose_time_req">اختر الوقت *</string>
+    <string name="max_image">العدد الأقصى من الصور</string>
+    <string name="capture">التقاط</string>
+    <string name="all">الكل</string>
+    <string name="for_you">لك</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">عفوًا! حدث خطأ</string>
+    <string name="common_error_message">حدث خطأ. (%d)</string>
+    <string name="connection_error_message">خطأ في الاتصال</string>
+    <string name="please_check_your_connection">يرجى التحقق من اتصالك بالإنترنت.</string>
+    <string name="token_expire">انتهت صلاحية رمز الدخول</string>
+    <string name="token_invalid">رمز الدخول غير صالح</string>
+    <string name="connection_timeout">انتهت مهلة الاتصال</string>
+    <string name="notify_system_error">خطأ في النظام</string>
+    <string name="default_error">عفوًا! حدث خطأ. يرجى المحاولة لاحقًا</string>
+    <string name="too_many_request_otp">لقد تجاوزت عدد المحاولات المسموح به. يرجى المحاولة مرة أخرى غدًا.</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">سهل اللعب</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">معزز لـ</string>
+    <string name="onboard_content_2">تلوين ممتع</string>
+    <string name="onboard_title_3">+1000 صورة من</string>
+    <string name="onboard_content_3">فن البكسل</string>
+    <string name="lucky_spin">عجلة الحظ</string>
+    <string name="free">مجاني</string>
+    <string name="setting">الإعدادات</string>
+    <string name="sound">الصوت</string>
+    <string name="music">الموسيقى</string>
+    <string name="vibration">الاهتزاز</string>
+    <string name="frame">الإطار</string>
+    <string name="background">الخلفية</string>
+    <string name="sticker">ملصق</string>
+    <string name="claim">احصل</string>
+    <string name="claim_x2">احصل ×2</string>
+    <string name="good_job">عمل رائع!!</string>
+    <string name="daily_reward">المكافأة اليومية</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="google">جوجل</string>
+    <string name="your_password">كلمة المرور الخاصة بك</string>
+    <string name="your_username">اسم المستخدم الخاص بك</string>
+    <string name="password">كلمة المرور</string>
+    <string name="new_image">صورة جديدة</string>
+    <string name="pokemon">بوكيمون</string>
+    <string name="shop">المتجر</string>
+    <string name="get">احصل</string>
+    <string name="fill">املأ</string>
+    <string name="find">ابحث</string>
+    <string name="boom">بوم</string>
+    <string name="item">عنصر</string>
+    <string name="packages">الحزم</string>
+    <string name="pixel_art">فن البكسل</string>
+    <string name="daily_quest">المهمة اليومية</string>
+    <string name="daily_login">تسجيل الدخول اليومي</string>
+    <string name="finish_3_pictures">أكمل 3 صور</string>
+    <string name="unlock_2_pictures">افتح صورتين</string>
+    <string name="my_work">عملي</string>
+    <string name="daily_pictures">صور يومية</string>
+    <string name="create_image">إنشاء صورة</string>
+    <string name="library">المكتبة</string>
+    <string name="daily_pic">صورة اليوم</string>
+    <string name="create">إنشاء</string>
+    <string name="new_pack">حزمة جديدة</string>
+    <string name="all_pack">جميع الحزم</string>
+    <string name="from_camera">من الكاميرا</string>
+    <string name="done">تم</string>
+    <string name="finish">إنهاء</string>
+    <string name="rank">الترتيب</string>
+    <string name="leaderboard">لوحة الصدارة</string>
+    <string name="puzzles">ألغاز</string>
+
+</resources>

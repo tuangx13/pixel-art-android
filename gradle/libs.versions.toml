@@ -1,0 +1,107 @@
+[versions]
+adjust-android = "5.4.3"
+appcompat = "1.6.1"
+guava = "31.1-android"
+installreferrer = "2.2"
+material = "1.12.0"
+constraintlayout = "2.1.4"
+junit = "4.13.2"
+androidx-junit = "1.2.1"
+espresso = "3.6.1"
+lifecycle = "2.6.1"
+navigation = "2.9.3"  # ← Đổi thành version mới
+hilt = "2.52"
+splash = "1.0.1"
+carbon = "0.16.0.1"
+sdp = "1.1.0"
+glide = "4.15.1"
+tedpermission = "3.4.2"
+coroutines = "1.7.3"
+retrofit = "2.9.0"
+rxjava3adapter = "3.0.0"
+okhttp = "5.0.0-alpha.10"
+lottie = "6.1.0"
+room = "2.6.1"
+dotsindicator = "4.3"
+firebase-bom = "32.1.1"
+firebase-crashlytics = "18.4.0"
+localization = "1.2.11"
+material-dialogs = "3.3.0"
+circleimageview = "3.1.0"
+imagepicker = "1.1.1"
+camerax = "1.3.2"
+kotlin = "2.0.21"
+nav-plugin = "2.9.3"
+gms = "4.3.15"
+crashlytics-gradle = "2.9.7"
+agp = "8.12.3"
+luckywheel = "1.1.6"
+coil = "3.0.4"
+runtime = "1.0.0-alpha05"
+play-services-auth = "21.2.0"
+fragment-ktx = "1.8.5"
+play-services-vision-common = "19.1.3"
+lifecycle-process = "2.9.4"
+
+[libraries]
+adjust-android = { module = "com.adjust.sdk:adjust-android", version.ref = "adjust-android" }
+adjust-android-webbridge = { module = "com.adjust.sdk:adjust-android-webbridge", version.ref = "adjust-android" }
+fragment-ktx = { module = "androidx.fragment:fragment-ktx", version.ref = "fragment-ktx" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
+installreferrer = { module = "com.android.installreferrer:installreferrer", version.ref = "installreferrer" }
+play-services-auth = { module = "com.google.android.gms:play-services-auth", version.ref = "play-services-auth" }
+coil = { module = "io.coil-kt.coil3:coil", version.ref = "coil" }
+coil-network-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coil" }
+luckywheel = { module = "com.github.caneryilmaz52:LuckyWheelView", version.ref = "luckywheel" }
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintlayout" }
+junit = { module = "junit:junit", version.ref = "junit" }
+androidx-junit = { module = "androidx.test.ext:junit", version.ref = "androidx-junit" }
+espresso = { module = "androidx.test.espresso:espresso-core", version.ref = "espresso" }
+livedata = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "lifecycle" }
+viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+navigation-fragment = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "navigation" }
+navigation-ui = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "navigation" }
+hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
+splash = { module = "androidx.core:core-splashscreen", version.ref = "splash" }
+carbon = { module = "tk.zielony:carbon", version.ref = "carbon" }
+sdp = { module = "com.intuit.sdp:sdp-android", version.ref = "sdp" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+glide-compiler = { module = "com.github.bumptech.glide:compiler", version.ref = "glide" }
+tedpermission = { module = "io.github.ParkSangGwon:tedpermission-normal", version.ref = "tedpermission" }
+coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+rxjava3adapter = { module = "com.github.akarnokd:rxjava3-retrofit-adapter", version.ref = "rxjava3adapter" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+logging-interceptor = { module = "com.squareup.okhttp3:logging-interceptor", version.ref = "okhttp" }
+lottie = { module = "com.airbnb.android:lottie", version.ref = "lottie" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+dotsindicator = { module = "com.tbuonomo:dotsindicator", version.ref = "dotsindicator" }
+firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics-ktx", version.ref = "firebase-crashlytics" }
+firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+firebase-analytics-ktx = { module = "com.google.firebase:firebase-analytics-ktx" }
+firebase-config = { module = "com.google.firebase:firebase-config-ktx" }
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
+localization = { module = "com.akexorcist:localization", version.ref = "localization" }
+material-dialogs = { module = "com.afollestad.material-dialogs:core", version.ref = "material-dialogs" }
+circleimageview = { module = "de.hdodenhof:circleimageview", version.ref = "circleimageview" }
+imagepicker = { module = "io.github.sangcomz:fishbun", version.ref = "imagepicker" }
+camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+camera-view = { module = "androidx.camera:camera-view", version.ref = "camerax" }
+androidx-runtime = { group = "androidx.xr.runtime", name = "runtime", version.ref = "runtime" }
+play-services-vision-common = { group = "com.google.android.gms", name = "play-services-vision-common", version.ref = "play-services-vision-common" }
+androidx-lifecycle-process = { group = "androidx.lifecycle", name = "lifecycle-process", version.ref = "lifecycle-process" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
+google-services = { id = "com.google.gms.google-services", version.ref = "gms" }
+crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "crashlytics-gradle" }
+safeargs = { id = "androidx.navigation.safeargs.kotlin", version.ref = "nav-plugin" }
+kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }

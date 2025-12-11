@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <!-- Icon cảnh báo phía trên -->
+    <ImageView
+        android:id="@+id/ivTitle"
+        android:layout_width="@dimen/_80sdp"
+        android:layout_height="@dimen/_80sdp"
+        android:layout_marginBottom="@dimen/_minus20sdp"
+        android:adjustViewBounds="true"
+        android:elevation="@dimen/_30sdp"
+        android:src="@drawable/ic_wrong"
+        app:layout_constraintBottom_toTopOf="@id/llBorderFrame"
+        app:layout_constraintEnd_toEndOf="@id/llBorderFrame"
+        app:layout_constraintStart_toStartOf="@id/llBorderFrame"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <!-- Frame viền ngoài -->
+    <FrameLayout
+        android:id="@+id/llBorderFrame"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_30sdp"
+        android:background="@drawable/border_frame_setting"
+        android:elevation="@dimen/_20sdp"
+        android:padding="@dimen/_3sdp"
+        app:layout_constraintBottom_toTopOf="@id/ivClose"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivTitle">
+
+        <!-- Frame nội dung bên trong -->
+        <LinearLayout
+            android:id="@+id/frameSetting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/border_setting_fragment"
+            android:orientation="vertical"
+            android:padding="@dimen/_13sdp">
+
+            <!-- Tiêu đề -->
+            <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:ellipsize="end"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/title_fail_dialog"
+                android:textSize="@dimen/_18sdp" />
+
+            <!-- Nội dung -->
+            <com.codefun.pixelart.customView.GradientTextDialog
+                android:id="@+id/tvContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:maxLines="5"
+                android:ellipsize="end"
+                android:lineSpacingExtra="@dimen/_2sdp"
+                android:text="@string/content_fail_dialog"
+                android:textSize="@dimen/_14sdp" />
+
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Button đóng (X) phía dưới -->
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/ivClose"
+        android:layout_width="@dimen/_56sdp"
+        android:layout_height="@dimen/_56sdp"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:adjustViewBounds="true"
+        android:elevation="@dimen/_25sdp"
+        android:src="@drawable/ic_cancel"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/llBorderFrame"
+        app:layout_constraintStart_toStartOf="@+id/llBorderFrame"
+        app:layout_constraintTop_toBottomOf="@+id/llBorderFrame" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

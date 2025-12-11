@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:id="@+id/llControl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_13sdp"
+        android:elevation="@dimen/_50sdp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="@dimen/_32sdp"
+            android:layout_height="@dimen/_32sdp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_back" />
+    </LinearLayout>
+
+    <com.codefun.pixelart.customView.SeekBarAward
+        android:id="@+id/seekbar_coloring"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_32sdp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:clickable="false"
+        android:clipToPadding="false"
+        android:elevation="@dimen/_50sdp"
+        android:focusable="false"
+        android:max="100"
+        android:paddingTop="@dimen/_12sdp"
+        android:paddingBottom="@dimen/_12sdp"
+        android:progress="0"
+        android:progressDrawable="@drawable/custom_progress"
+        android:thumb="@drawable/ic_award"
+        android:thumbOffset="0dp"
+        app:layout_constraintBottom_toBottomOf="@id/llControl"
+        app:layout_constraintEnd_toStartOf="@id/llCoinAll"
+        app:layout_constraintStart_toEndOf="@id/llControl"
+        app:layout_constraintTop_toTopOf="@id/llControl">
+
+    </com.codefun.pixelart.customView.SeekBarAward>
+
+    <LinearLayout
+        android:id="@+id/llCoinAll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_13sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:background="@drawable/bg_coin"
+        android:elevation="@dimen/_50sdp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:src="@drawable/ic_coin" />
+
+        <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+            android:id="@+id/tvCoin"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="@dimen/_4sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:fontFamily="@font/pay_tone_one"
+            android:gravity="center|start"
+            android:textColor="@color/color_F72501"
+            android:textSize="@dimen/_14sdp" />
+
+        <ImageView
+            android:id="@+id/ivAdd"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:src="@drawable/ic_add"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <!--    <com.codefun.pixelart.customView.CustomPixelView
+            android:id="@+id/pixelView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <com.codefun.pixelart.customView.CustomPixelView
+        android:id="@+id/pixelView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/frameQuality1"
+        android:layout_width="@dimen/_24sdp"
+        android:layout_height="@dimen/_24sdp"
+        android:layout_marginTop="-10dp"
+        android:layout_marginEnd="-10dp"
+        android:background="@drawable/ic_video"
+        android:elevation="@dimen/_10sdp"
+        android:paddingHorizontal="@dimen/_2sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/layoutFrameSuggest"
+        app:layout_constraintTop_toTopOf="@+id/layoutFrameSuggest"></ImageView>
+
+    <!--    <FrameLayout
+            android:id="@+id/frameQuality1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-5dp"
+            android:layout_marginEnd="-10dp"
+            android:background="@drawable/bg_frame_suggest_quality"
+            android:elevation="@dimen/_10sdp"
+            android:paddingHorizontal="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="@+id/layoutFrameSuggest"
+            app:layout_constraintTop_toTopOf="@+id/layoutFrameSuggest">
+
+            <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                android:id="@+id/tvQuality1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:text="89"
+                android:textSize="@dimen/_10sdp" />
+        </FrameLayout>-->
+
+    <FrameLayout
+        android:id="@+id/frameQuality2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_42sdp"
+        android:layout_marginEnd="-10dp"
+        android:background="@drawable/bg_frame_suggest_quality"
+        android:elevation="@dimen/_10sdp"
+        android:paddingHorizontal="@dimen/_2sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/layoutFrameSuggest"
+        app:layout_constraintTop_toBottomOf="@+id/frameQuality1"
+        app:layout_constraintTop_toTopOf="@+id/layoutFrameSuggest">
+
+        <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+            android:id="@+id/tvQuality2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pay_tone_one"
+            android:gravity="center"
+            android:text="89"
+            android:textSize="@dimen/_10sdp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/frameQuality3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_90sdp"
+        android:layout_marginEnd="-10dp"
+        android:background="@drawable/bg_frame_suggest_quality"
+        android:elevation="@dimen/_10sdp"
+        android:paddingHorizontal="@dimen/_2sdp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/layoutFrameSuggest"
+        app:layout_constraintTop_toBottomOf="@+id/frameQuality2"
+        app:layout_constraintTop_toTopOf="@+id/layoutFrameSuggest">
+
+        <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+            android:id="@+id/tvQuality3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pay_tone_one"
+            android:gravity="center"
+            android:text="89"
+            android:textSize="@dimen/_10sdp" />
+    </FrameLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutFrameSuggest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_12sdp"
+        android:layout_marginBottom="@dimen/_12sdp"
+        app:layout_constraintBottom_toTopOf="@+id/llBottomColor"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <FrameLayout
+            android:id="@+id/frameClean"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_frame_suggest"
+            android:padding="@dimen/_4sdp"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:src="@drawable/ic_clean" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frameBoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_8sdp"
+            android:background="@drawable/bg_frame_suggest"
+            android:padding="@dimen/_4sdp"
+            app:layout_constraintBottom_toTopOf="@+id/frameFind"
+            app:layout_constraintTop_toBottomOf="@+id/frameClean">
+
+            <ImageView
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:src="@drawable/ic_bomb" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frameFind"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_frame_suggest"
+            android:padding="@dimen/_4sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/frameBoom">
+
+            <ImageView
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:src="@drawable/ic_find" />
+        </FrameLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- <LinearLayout
+         android:id="@+id/btnFinish"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_marginStart="@dimen/_8sdp"
+         android:layout_marginBottom="@dimen/_10sdp"
+         android:background="@drawable/bg_button"
+         android:gravity="center"
+         android:paddingHorizontal="@dimen/_12sdp"
+         android:paddingVertical="@dimen/_8sdp"
+         app:layout_constraintBottom_toTopOf="@+id/llBottomColor"
+         app:layout_constraintStart_toStartOf="parent">
+
+         <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+             android:id="@+id/tvFinish"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:fontFamily="@font/pay_tone_one"
+             android:gravity="center"
+             android:text="@string/finish"
+             android:textSize="@dimen/_14sdp" />
+     </LinearLayout>-->
+
+    <LinearLayout
+        android:id="@+id/llBottomColor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorBottomNavigate"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_6sdp"
+        android:paddingVertical="@dimen/_6sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:id="@+id/llCleanAll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_layout_enery"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/_8sdp"
+            android:paddingVertical="@dimen/_6sdp">
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_enery_border">
+
+                <FrameLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_2sdp"
+                    android:background="@drawable/bg_enery"
+                    android:padding="@dimen/_4sdp">
+
+                    <ImageView
+                        android:layout_width="@dimen/_30sdp"
+                        android:layout_height="@dimen/_30sdp"
+                        android:src="@drawable/ic_enery" />
+                </FrameLayout>
+            </FrameLayout>
+
+            <ImageView
+                android:visibility="gone"
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:src="@drawable/ic_video" />
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rcvColor"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

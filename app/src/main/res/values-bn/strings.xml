@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="cancel_dialog">বাতিল</string>
+    <string name="agree_dialog">সম্মত</string>
+    <string name="add_record">রেকর্ড যোগ করুন</string>
+    <string name="attention">মনোযোগ</string>
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+    <string name="next">পরবর্তী</string>
+    <string name="play_now">এখন খেলুন</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="started">শুরু করুন</string>
+    <string name="skip">এড়িয়ে যান</string>
+    <string name="permission_denied">যদি আপনি অনুমতি না দেন, আপনি এই সেবা ব্যবহার করতে পারবেন না। \n\n[সেটিংস] > [পারমিশন]-এ অনুমতি চালু করুন</string>
+    <string name="enter_name">নাম লিখুন</string>
+    <string name="try_again">আবার চেষ্টা করুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="save_post">পোস্ট সংরক্ষণ করুন</string>
+    <string name="agree">সম্মত</string>
+    <string name="method_picking">পদ্ধতি নির্বাচন</string>
+    <string name="camera">ক্যামেরা</string>
+    <string name="gallery">গ্যালারি</string>
+    <string name="not_selected_image">কোনো ছবি নির্বাচিত হয়নি</string>
+    <string name="log_out">লগ আউট</string>
+    <string name="choose_image">ছবি নির্বাচন করুন</string>
+    <string name="choose_time_req">সময় নির্বাচন করুন *</string>
+    <string name="max_image">সর্বাধিক ছবির সংখ্যা</string>
+    <string name="capture">ক্যাপচার</string>
+    <string name="all">সব</string>
+    <string name="for_you">আপনার জন্য</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">উফ! কিছু একটা ভুল হয়েছে</string>
+    <string name="common_error_message">একটি ত্রুটি ঘটেছে। (%d)</string>
+    <string name="connection_error_message">সংযোগ ত্রুটি</string>
+    <string name="please_check_your_connection">অনুগ্রহ করে আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।</string>
+    <string name="token_expire">অ্যাক্সেস টোকেনের মেয়াদ শেষ হয়েছে</string>
+    <string name="token_invalid">অ্যাক্সেস টোকেন অকার্যকর</string>
+    <string name="connection_timeout">সংযোগের সময় শেষ</string>
+    <string name="notify_system_error">সিস্টেম ত্রুটি</string>
+    <string name="default_error">উফ! কিছু একটা ভুল হয়েছে। অনুগ্রহ করে পরে আবার চেষ্টা করুন</string>
+    <string name="too_many_request_otp">আপনি অনুমোদিত সংখ্যার বেশি বার চেষ্টা করেছেন। অনুগ্রহ করে আগামীকাল আবার চেষ্টা করুন।</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">সহজে খেলা যায়</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">বুস্টার</string>
+    <string name="onboard_content_2">মজার রঙ করার জন্য</string>
+    <string name="onboard_title_3">১০০০+ ছবি</string>
+    <string name="onboard_content_3">পিক্সেল আর্ট</string>
+    <string name="lucky_spin">লাকি স্পিন</string>
+    <string name="free">বিনামূল্যে</string>
+    <string name="setting">সেটিংস</string>
+    <string name="sound">শব্দ</string>
+    <string name="music">সংগীত</string>
+    <string name="vibration">কম্পন</string>
+    <string name="frame">ফ্রেম</string>
+    <string name="background">পটভূমি</string>
+    <string name="sticker">স্টিকার</string>
+    <string name="claim">দাবি করুন</string>
+    <string name="claim_x2">দাবি করুন x2</string>
+    <string name="good_job">ভালো হয়েছে!!</string>
+    <string name="daily_reward">দৈনিক পুরস্কার</string>
+    <string name="sign_in">সাইন ইন</string>
+    <string name="username">ব্যবহারকারীর নাম</string>
+    <string name="google">গুগল</string>
+    <string name="your_password">আপনার পাসওয়ার্ড</string>
+    <string name="your_username">আপনার ব্যবহারকারীর নাম</string>
+    <string name="password">পাসওয়ার্ড</string>
+    <string name="new_image">নতুন ছবি</string>
+    <string name="pokemon">পোকেমন</string>
+    <string name="shop">দোকান</string>
+    <string name="get">পান</string>
+    <string name="fill">ভরুন</string>
+    <string name="find">খুঁজুন</string>
+    <string name="boom">বুম</string>
+    <string name="item">আইটেম</string>
+    <string name="packages">প্যাকেজ</string>
+    <string name="pixel_art">পিক্সেল আর্ট</string>
+    <string name="daily_quest">দৈনিক কোয়েস্ট</string>
+    <string name="daily_login">দৈনিক লগইন</string>
+    <string name="finish_3_pictures">৩টি ছবি শেষ করুন</string>
+    <string name="unlock_2_pictures">২টি ছবি আনলক করুন</string>
+    <string name="my_work">আমার কাজ</string>
+    <string name="daily_pictures">দৈনিক ছবি</string>
+    <string name="create_image">ছবি তৈরি করুন</string>
+    <string name="library">লাইব্রেরি</string>
+    <string name="daily_pic">দৈনিক ছবি</string>
+    <string name="create">তৈরি করুন</string>
+    <string name="new_pack">নতুন প্যাক</string>
+    <string name="all_pack">সব প্যাক</string>
+    <string name="from_camera">ক্যামেরা থেকে</string>
+    <string name="done">সম্পন্ন</string>
+    <string name="finish">শেষ</string>
+    <string name="rank">র‌্যাঙ্ক</string>
+    <string name="leaderboard">লিডারবোর্ড</string>
+    <string name="puzzles">পাজল</string>
+
+</resources>

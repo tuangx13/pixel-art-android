@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+   <ScrollView
+       android:layout_width="match_parent"
+       android:layout_height="match_parent">
+
+       <androidx.constraintlayout.widget.ConstraintLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content">
+
+           <LinearLayout
+               android:id="@+id/llControl"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:background="@drawable/bg_control_mywork"
+               android:gravity="start"
+               android:orientation="horizontal"
+               android:paddingVertical="@dimen/_10sdp"
+               app:layout_constraintEnd_toEndOf="parent"
+               app:layout_constraintStart_toStartOf="parent"
+               app:layout_constraintTop_toTopOf="parent">
+
+               <LinearLayout
+                   android:id="@+id/llMyWork"
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_marginStart="@dimen/_12sdp"
+                   android:background="@drawable/bg_viewpager_mywork"
+                   android:gravity="center"
+                   android:paddingHorizontal="@dimen/_10sdp"
+                   android:paddingVertical="@dimen/_4sdp">
+
+                   <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                       android:id="@+id/tvTitle"
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:fontFamily="@font/pay_tone_one"
+                       android:gravity="center"
+                       android:text="@string/my_work"
+                       android:textSize="@dimen/_20sdp"
+                       app:layout_constraintStart_toStartOf="parent"
+                       app:layout_constraintTop_toTopOf="parent" />
+               </LinearLayout>
+
+               <LinearLayout
+                   android:id="@+id/llCreate"
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:layout_marginStart="@dimen/_12sdp"
+                   android:background="@drawable/bg_viewpager_mywork"
+                   android:gravity="center"
+                   android:paddingHorizontal="@dimen/_10sdp"
+                   android:paddingVertical="@dimen/_4sdp">
+
+                   <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                       android:id="@+id/tvCreate"
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:fontFamily="@font/pay_tone_one"
+                       android:gravity="center|start"
+                       android:text="@string/create"
+                       android:textSize="@dimen/_20sdp"
+                       app:layout_constraintStart_toStartOf="parent"
+                       app:layout_constraintTop_toTopOf="parent" />
+               </LinearLayout>
+
+
+           </LinearLayout>
+
+           <androidx.recyclerview.widget.RecyclerView
+               android:id="@+id/rcvWork"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:visibility="gone"
+               app:layout_constraintEnd_toEndOf="parent"
+               app:layout_constraintStart_toStartOf="parent"
+               app:layout_constraintTop_toBottomOf="@+id/llControl" />
+
+           <androidx.recyclerview.widget.RecyclerView
+               android:id="@+id/rcvCreate"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:visibility="gone"
+               app:layout_constraintEnd_toEndOf="parent"
+               app:layout_constraintStart_toStartOf="parent"
+               app:layout_constraintTop_toBottomOf="@+id/llControl" />
+       </androidx.constraintlayout.widget.ConstraintLayout>
+   </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

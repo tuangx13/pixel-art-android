@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash"
+        android:name="com.codefun.pixelart.ui.splash.SplashFragment" >
+    </fragment>
+
+
+    <dialog
+        android:id="@+id/congratulationDialog"
+        android:name="com.codefun.pixelart.ui.congratulation.CongratulationDialog"
+        tools:layout="@layout/dialog_congratulations">
+
+        <!-- Đổi từ path sang query parameters -->
+        <deepLink app:uri="pixelart://congratulation?puzzleId={puzzleId}&amp;coinReward={coinReward}&amp;userPuzzleId={userPuzzleId}" />
+
+        <argument
+            android:name="userPuzzleId"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="puzzleId"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="coinReward"
+            android:defaultValue="0"
+            app:argType="integer" />
+    </dialog>
+
+    <include
+        android:id="@+id/workFragment"
+        app:graph="@navigation/work_navigation" />
+
+    <include
+        android:id="@+id/dailyFragment"
+        app:graph="@navigation/daily_navigation" />
+
+    <include
+        android:id="@+id/createFragment"
+        app:graph="@navigation/create_navigation" />
+
+    <include
+        android:id="@+id/rankFragment"
+        app:graph="@navigation/rank_navigation" />
+
+    <include
+        android:id="@+id/libraryFragment"
+        app:graph="@navigation/library_navigation" />
+
+    <include
+        android:id="@+id/onboardFragment"
+        app:graph="@navigation/onboard_navigation" />
+
+    <include
+        android:id="@+id/loginFragment"
+        app:graph="@navigation/auth_navigation" />
+</navigation>

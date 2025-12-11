@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">ยืนยัน</string>
+    <string name="cancel_dialog">ยกเลิก</string>
+    <string name="agree_dialog">ตกลง</string>
+    <string name="add_record">เพิ่มบันทึก</string>
+    <string name="attention">คำเตือน</string>
+    <string name="select_language">เลือกภาษา</string>
+    <string name="next">ถัดไป</string>
+    <string name="play_now">เล่นเลย</string>
+    <string name="ok">ตกลง</string>
+    <string name="started">เริ่มต้น</string>
+    <string name="skip">ข้าม</string>
+    <string name="permission_denied">หากคุณไม่อนุญาต คุณจะไม่สามารถใช้บริการนี้ได้\n\nโปรดเปิดสิทธิ์ที่ [การตั้งค่า] > [สิทธิ์]</string>
+    <string name="enter_name">กรอกชื่อ</string>
+    <string name="try_again">ลองอีกครั้ง</string>
+    <string name="save">บันทึก</string>
+    <string name="save_post">บันทึกโพสต์</string>
+    <string name="agree">ตกลง</string>
+    <string name="method_picking">วิธีการเลือก</string>
+    <string name="camera">กล้อง</string>
+    <string name="gallery">แกลเลอรี</string>
+    <string name="not_selected_image">ไม่ได้เลือกภาพ</string>
+    <string name="log_out">ออกจากระบบ</string>
+    <string name="choose_image">เลือกภาพ</string>
+    <string name="choose_time_req">เลือกเวลา *</string>
+    <string name="max_image">จำนวนภาพสูงสุด</string>
+    <string name="capture">ถ่ายภาพ</string>
+    <string name="all">ทั้งหมด</string>
+    <string name="for_you">สำหรับคุณ</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">อุปส์! มีข้อผิดพลาดเกิดขึ้น</string>
+    <string name="common_error_message">เกิดข้อผิดพลาด (%d)</string>
+    <string name="connection_error_message">การเชื่อมต่อล้มเหลว</string>
+    <string name="please_check_your_connection">โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ</string>
+    <string name="token_expire">โทเค็นหมดอายุแล้ว</string>
+    <string name="token_invalid">โทเค็นไม่ถูกต้อง</string>
+    <string name="connection_timeout">หมดเวลาในการเชื่อมต่อ</string>
+    <string name="notify_system_error">ข้อผิดพลาดของระบบ</string>
+    <string name="default_error">อุปส์! มีข้อผิดพลาดเกิดขึ้น โปรดลองอีกครั้งภายหลัง</string>
+    <string name="too_many_request_otp">คุณใส่รหัสเกินจำนวนครั้งที่กำหนด โปรดลองใหม่วันถัดไป</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">เล่นง่าย</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">ตัวช่วยสำหรับ</string>
+    <string name="onboard_content_2">การระบายสีสนุกๆ</string>
+    <string name="onboard_title_3">ภาพมากกว่า 1000+</string>
+    <string name="onboard_content_3">พิกเซลอาร์ต</string>
+    <string name="lucky_spin">วงล้อเสี่ยงโชค</string>
+    <string name="free">ฟรี</string>
+    <string name="setting">การตั้งค่า</string>
+    <string name="sound">เสียง</string>
+    <string name="music">เพลง</string>
+    <string name="vibration">การสั่น</string>
+    <string name="frame">กรอบ</string>
+    <string name="background">พื้นหลัง</string>
+    <string name="sticker">สติกเกอร์</string>
+    <string name="claim">รับรางวัล</string>
+    <string name="claim_x2">รับรางวัล x2</string>
+    <string name="good_job">เยี่ยมมาก!!</string>
+    <string name="daily_reward">รางวัลประจำวัน</string>
+    <string name="sign_in">เข้าสู่ระบบ</string>
+    <string name="username">ชื่อผู้ใช้</string>
+    <string name="google">Google</string>
+    <string name="your_password">รหัสผ่านของคุณ</string>
+    <string name="your_username">ชื่อผู้ใช้ของคุณ</string>
+    <string name="password">รหัสผ่าน</string>
+    <string name="new_image">ภาพใหม่</string>
+    <string name="pokemon">โปเกมอน</string>
+    <string name="shop">ร้านค้า</string>
+    <string name="get">รับ</string>
+    <string name="fill">เติม</string>
+    <string name="find">ค้นหา</string>
+    <string name="boom">บูม</string>
+    <string name="item">ไอเท็ม</string>
+    <string name="packages">แพ็คเกจ</string>
+    <string name="pixel_art">พิกเซลอาร์ต</string>
+    <string name="daily_quest">ภารกิจประจำวัน</string>
+    <string name="daily_login">เข้าสู่ระบบประจำวัน</string>
+    <string name="finish_3_pictures">เสร็จสิ้น 3 รูปภาพ</string>
+    <string name="unlock_2_pictures">ปลดล็อค 2 รูปภาพ</string>
+    <string name="my_work">งานของฉัน</string>
+    <string name="daily_pictures">รูปภาพประจำวัน</string>
+    <string name="create_image">สร้างภาพ</string>
+    <string name="library">คลัง</string>
+    <string name="daily_pic">ภาพประจำวัน</string>
+    <string name="create">สร้าง</string>
+    <string name="new_pack">แพ็คใหม่</string>
+    <string name="all_pack">ทุกแพ็ค</string>
+    <string name="from_camera">จากกล้อง</string>
+    <string name="done">เสร็จสิ้น</string>
+    <string name="finish">สิ้นสุด</string>
+    <string name="rank">อันดับ</string>
+    <string name="leaderboard">กระดานผู้นำ</string>
+    <string name="puzzles">ปริศนา</string>
+
+</resources>
+

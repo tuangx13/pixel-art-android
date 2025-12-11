@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644110247271",
+    "project_id": "pixel-art-b5cd4",
+    "storage_bucket": "pixel-art-b5cd4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644110247271:android:28b00c0da30162844a3bc2",
+        "android_client_info": {
+          "package_name": "com.codefun.pixelart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6zJaUz_jOubZuNPK6wsy1U7CX_5w23Co"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

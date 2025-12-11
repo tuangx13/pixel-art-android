@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/work_navigation"
+    app:startDestination="@id/workFragment">
+
+    <fragment
+        android:id="@+id/workFragment"
+        android:name="com.codefun.pixelart.ui.mywork.MyWorkFragment"
+        android:label="Work"
+        tools:layout="@layout/fragment_my_work">
+        <deepLink app:uri="pixelart://work" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/playerFragment"
+        android:name="com.codefun.pixelart.ui.player.PlayerFragment"
+        android:label="Player"
+        tools:layout="@layout/fragment_player">
+        <deepLink app:uri="pixelart://player" />
+    </fragment>
+
+</navigation>

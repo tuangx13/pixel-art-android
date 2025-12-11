@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">Kumpirmahin</string>
+    <string name="cancel_dialog">Kanselahin</string>
+    <string name="agree_dialog">Sumang-ayon</string>
+    <string name="add_record">Magdagdag ng Rekord</string>
+    <string name="attention">Pansin</string>
+    <string name="select_language">Pumili ng wika</string>
+    <string name="next">Susunod</string>
+    <string name="play_now">Maglaro Ngayon</string>
+    <string name="ok">OK</string>
+    <string name="started">MAGSIMULA</string>
+    <string name="skip">Laktawan</string>
+    <string name="permission_denied">Kung hindi mo pinayagan ang antas, hindi mo magagamit ang serbisyong ito.\n\nMangyaring i-enable ang mga permiso sa [Mga Setting] > [Mga Permiso]</string>
+    <string name="enter_name">Ilagay ang pangalan</string>
+    <string name="try_again">Subukang muli</string>
+    <string name="save">I-save</string>
+    <string name="save_post">I-save ang Post</string>
+    <string name="agree">Sumang-ayon</string>
+    <string name="method_picking">Pamamaraan ng pagpili</string>
+    <string name="camera">Kamera</string>
+    <string name="gallery">Gallery</string>
+    <string name="not_selected_image">Walang napiling larawan</string>
+    <string name="log_out">Mag-log out</string>
+    <string name="choose_image">Pumili ng larawan</string>
+    <string name="choose_time_req">Pumili ng oras *</string>
+    <string name="max_image">Pinakamataas na bilang ng mga larawan</string>
+    <string name="capture">Kunan</string>
+    <string name="all">Lahat</string>
+    <string name="for_you">Para Sa Iyo</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">Oops! May naganap na error</string>
+    <string name="common_error_message">Nagkaroon ng error. (%d)</string>
+    <string name="connection_error_message">Error sa koneksyon</string>
+    <string name="please_check_your_connection">Pakisuri ang iyong koneksyon sa internet.</string>
+    <string name="token_expire">Nag-expire na ang access token</string>
+    <string name="token_invalid">Hindi wasto ang access token</string>
+    <string name="connection_timeout">Nag-time out ang koneksyon</string>
+    <string name="notify_system_error">Error sa Sistema</string>
+    <string name="default_error">Oops! May naganap na error. Pakisubukang muli mamaya</string>
+    <string name="too_many_request_otp">Lumagpas ka na sa pinahihintulutang bilang ng pagtatangka. Pakisubukang muli bukas.</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">Madaling laruin</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">Pampabilis para sa</string>
+    <string name="onboard_content_2">masayang pagkukulay</string>
+    <string name="onboard_title_3">1000+ mga larawan ng</string>
+    <string name="onboard_content_3">pixel art</string>
+    <string name="lucky_spin">MASUWERTENG IKOT</string>
+    <string name="free">Libre</string>
+    <string name="setting">Mga Setting</string>
+    <string name="sound">Tunog</string>
+    <string name="music">Musika</string>
+    <string name="vibration">Pagyanig</string>
+    <string name="frame">Frame</string>
+    <string name="background">Background</string>
+    <string name="sticker">Sticker</string>
+    <string name="claim">KUNIN</string>
+    <string name="claim_x2">Kunin x2</string>
+    <string name="good_job">MAGALING!!</string>
+    <string name="daily_reward">ARAW-ARAW NA GANTIMPALA</string>
+    <string name="sign_in">Mag-sign in</string>
+    <string name="username">Username</string>
+    <string name="google">Google</string>
+    <string name="your_password">Ang iyong password</string>
+    <string name="your_username">Ang iyong username</string>
+    <string name="password">Password</string>
+    <string name="new_image">Bagong larawan</string>
+    <string name="pokemon">Pokemon</string>
+    <string name="shop">Tindahan</string>
+    <string name="get">Kunin</string>
+    <string name="fill">Punan</string>
+    <string name="find">Hanapin</string>
+    <string name="boom">Boom</string>
+    <string name="item">Bagay</string>
+    <string name="packages">Pakete</string>
+    <string name="pixel_art">Pixel Art</string>
+    <string name="daily_quest">Araw-araw na Misyon</string>
+    <string name="daily_login">Araw-araw na Pag-login</string>
+    <string name="finish_3_pictures">Tapusin ang 3 larawan</string>
+    <string name="unlock_2_pictures">I-unlock ang 2 larawan</string>
+    <string name="my_work">Aking Gawa</string>
+    <string name="daily_pictures">Araw-araw na mga larawan</string>
+    <string name="create_image">Lumikha ng larawan</string>
+    <string name="library">Library</string>
+    <string name="daily_pic">Araw-araw na Pic</string>
+    <string name="create">Lumikha</string>
+    <string name="new_pack">Bagong pack</string>
+    <string name="all_pack">Lahat ng pack</string>
+    <string name="from_camera">Mula sa kamera</string>
+    <string name="done">Tapos</string>
+    <string name="finish">Tapos</string>
+    <string name="rank">Ranggo</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="puzzles">Mga Puzzle</string>
+
+</resources>

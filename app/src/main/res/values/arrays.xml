@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="corner_colors">
+        <item>@color/white</item>
+        <item>@color/Primary</item>
+    </array>
+</resources>

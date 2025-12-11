@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="MeowBottomNavigation">
+        <attr name="mbn_defaultIconColor" format="color" />
+        <attr name="mbn_selectedIconColor" format="color" />
+        <attr name="mbn_backgroundBottomColor" format="color" />
+        <attr name="mbn_circleColor" format="color" />
+        <attr name="mbn_countTextColor" format="color" />
+        <attr name="mbn_countBackgroundColor" format="color" />
+        <attr name="mbn_countTypeface" format="string" />
+        <attr name="mbn_rippleColor" format="color" />
+        <attr name="mbn_shadowColor" format="color" />
+        <attr name="mbn_hasAnimation" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="ToolbarCustomer">
+        <attr name="txt_toolbar" format="string" />
+    </declare-styleable>
+
+    <declare-styleable name="SpinWheel">
+        <attr name="sw_colorPiece" format="reference" />
+        <attr name="sw_itemArray" format="reference" />
+        <attr name="sw_pieceQuality" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="LuckyWheelView">
+
+        <attr name="arrowPosition" format="enum">
+            <enum name="TOP" value="1" />
+            <enum name="CENTER" value="2" />
+        </attr>
+
+        <attr name="arrowAnimationEnable" format="boolean" />
+        <attr name="arrowSwingDuration" format="integer" />
+        <attr name="arrowSwingDistance" format="float" />
+        <attr name="arrowSwingSlowdownMultiplier" format="float" />
+
+        <attr name="wheelTopArrow" format="reference" />
+        <attr name="wheelTopArrowWidth" format="dimension" />
+        <attr name="wheelTopArrowHeight" format="dimension" />
+        <attr name="wheelTopArrowColor" format="color" />
+        <attr name="wheelTopArrowMargin" format="dimension" />
+
+        <attr name="wheelCenterImage" format="reference" />
+        <attr name="wheelCenterImageWidth" format="dimension" />
+        <attr name="wheelCenterImageHeight" format="dimension" />
+
+        <attr name="wheelCenterArrow" format="reference" />
+        <attr name="wheelCenterArrowWidth" format="dimension" />
+        <attr name="wheelCenterArrowHeight" format="dimension" />
+        <attr name="wheelCenterArrowColor" format="color" />
+        <attr name="wheelCenterArrowMarginTop" format="dimension" />
+        <attr name="wheelCenterArrowMarginBottom" format="dimension" />
+
+        <attr name="wheelCenterText" format="string" />
+        <attr name="wheelCenterTextColor" format="color" />
+        <attr name="wheelCenterTextSize" format="dimension" />
+        <attr name="wheelCenterTextFont" format="reference" />
+
+        <attr name="rotateDirection" format="enum">
+            <enum name="CLOCKWISE" value="1" />
+            <enum name="COUNTER_CLOCKWISE" value="2" />
+        </attr>
+
+        <attr name="rotationViaSwipe" format="boolean" />
+        <attr name="swipeDistance" format="integer" />
+
+        <attr name="stopCenterOfItem" format="boolean" />
+
+        <attr name="rotateTime" format="integer" />
+        <attr name="rotateSpeed" format="enum">
+            <enum name="FAST" value="15" />
+            <enum name="NORMAL" value="10" />
+            <enum name="SLOW" value="5" />
+        </attr>
+        <attr name="rotateSpeedMultiplier" format="float" />
+
+        <attr name="drawWheelStroke" format="boolean" />
+        <attr name="wheelStrokeColor" format="color" />
+        <attr name="wheelStrokeThickness" format="dimension" />
+
+        <attr name="drawItemSeparator" format="boolean" />
+        <attr name="wheelItemSeparatorColor" format="color" />
+        <attr name="itemSeparatorThickness" format="dimension" />
+
+        <attr name="drawCenterPoint" format="boolean" />
+        <attr name="centerPointColor" format="color" />
+        <attr name="centerPointRadius" format="dimension" />
+
+        <attr name="drawCornerPoints" format="boolean" />
+        <attr name="cornerPointsEachSlice" format="integer" />
+        <attr name="cornerPointsColor" format="color" />
+        <attr name="useRandomCornerPointsColor" format="boolean" />
+        <attr name="useCornerPointsGlowEffect" format="boolean" />
+        <attr name="cornerPointsColorChangeSpeedMs" format="integer" />
+        <attr name="cornerPointsRadius" format="dimension" />
+
+        <attr name="textOrientation" format="enum">
+            <enum name="HORIZONTAL" value="1" />
+            <enum name="VERTICAL" value="2" />
+            <enum name="VERTICAL_TO_CENTER" value="3" />
+            <enum name="VERTICAL_TO_CORNER" value="4" />
+        </attr>
+        <attr name="textPadding" format="dimension" />
+        <attr name="textSize" format="dimension" />
+        <attr name="letterSpacing" format="float" />
+        <attr name="textFont" format="reference" />
+        <attr name="textPositionFraction" format="float" />
+
+        <attr name="iconPosition" format="float" />
+        <attr name="iconSizeMultiplier" format="float" />
+
+    </declare-styleable>
+
+    <declare-styleable name="StickerView">
+        <attr name="showIcons" format="boolean" />
+        <attr name="showBorder" format="boolean" />
+        <attr name="bringToFrontCurrentSticker" format="boolean" />
+        <attr name="borderColor" format="color" />
+        <attr name="borderAlpha" format="integer" />
+    </declare-styleable>
+
+    <declare-styleable name="GradientStrokeShadowTextView">
+        <!-- Gradient Colors -->
+        <attr name="gradientColorTop" format="color" />
+        <attr name="gradientColorBottom" format="color" />
+
+        <!-- Stroke -->
+        <attr name="strokeWidth" format="dimension" />
+        <attr name="drawStroke" format="boolean" />
+
+        <!-- Shadow -->
+        <attr name="shadowOffsetX" format="dimension" />
+        <attr name="shadowOffsetY" format="dimension" />
+        <attr name="shadowAlpha" format="integer" />
+        <attr name="drawShadow" format="boolean" />
+
+        <!-- Text Gravity -->
+        <attr name="textGravityCustom" format="enum">
+            <enum name="left" value="0" />
+            <enum name="center" value="1" />
+            <enum name="right" value="2" />
+        </attr>
+
+        <!-- Letter Spacing -->
+        <attr name="letterSpacingCustom" format="float" />
+    </declare-styleable>
+</resources>

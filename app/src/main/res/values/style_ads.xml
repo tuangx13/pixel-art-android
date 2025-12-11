@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="NativeAdsView">
+        <!-- Ad style selection -->
+        <attr name="template_type" format="reference" />
+        <attr name="enable" format="reference" />
+        <attr name="adStyle" format="enum">
+            <enum name="style_1" value="0" />
+            <enum name="style_2" value="1" />
+            <enum name="style_3" value="2" />
+        </attr>
+    </declare-styleable>
+</resources>

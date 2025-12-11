@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">Подтвердить</string>
+    <string name="cancel_dialog">Отмена</string>
+    <string name="agree_dialog">Согласен</string>
+    <string name="add_record">Добавить запись</string>
+    <string name="attention">Внимание</string>
+    <string name="select_language">Выберите язык</string>
+    <string name="next">Далее</string>
+    <string name="play_now">Играть сейчас</string>
+    <string name="ok">ОК</string>
+    <string name="started">НАЧАТЬ</string>
+    <string name="skip">Пропустить</string>
+    <string name="permission_denied">Если вы не разрешите доступ, вы не сможете использовать этот сервис. \n\nПожалуйста, включите разрешения в [Настройки] > [Разрешения]</string>
+    <string name="enter_name">Введите имя</string>
+    <string name="try_again">Попробовать снова</string>
+    <string name="save">Сохранить</string>
+    <string name="save_post">Сохранить пост</string>
+    <string name="agree">Согласен</string>
+    <string name="method_picking">Выбор метода</string>
+    <string name="camera">Камера</string>
+    <string name="gallery">Галерея</string>
+    <string name="not_selected_image">Изображение не выбрано</string>
+    <string name="log_out">Выйти</string>
+    <string name="choose_image">Выберите изображение</string>
+    <string name="choose_time_req">Выберите время *</string>
+    <string name="max_image">Максимальное количество изображений</string>
+    <string name="capture">Снять</string>
+    <string name="all">Все</string>
+    <string name="for_you">Для вас</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">Упс! Произошла ошибка</string>
+    <string name="common_error_message">Произошла ошибка. (%d)</string>
+    <string name="connection_error_message">Ошибка соединения</string>
+    <string name="please_check_your_connection">Пожалуйста, проверьте подключение к интернету.</string>
+    <string name="token_expire">Срок действия токена истёк</string>
+    <string name="token_invalid">Недействительный токен доступа</string>
+    <string name="connection_timeout">Время ожидания соединения истекло</string>
+    <string name="notify_system_error">Системная ошибка</string>
+    <string name="default_error">Упс! Произошла ошибка. Попробуйте позже</string>
+    <string name="too_many_request_otp">Вы превысили количество попыток. Пожалуйста, попробуйте снова завтра.</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">Легко играть</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">Ускоритель для</string>
+    <string name="onboard_content_2">весёлой раскраски</string>
+    <string name="onboard_title_3">1000+ изображений</string>
+    <string name="onboard_content_3">пиксель-арта</string>
+    <string name="lucky_spin">СЧАСТЛИВЫЙ СПИН</string>
+    <string name="free">Бесплатно</string>
+    <string name="setting">Настройки</string>
+    <string name="sound">Звук</string>
+    <string name="music">Музыка</string>
+    <string name="vibration">Вибрация</string>
+    <string name="frame">Рамка</string>
+    <string name="background">Фон</string>
+    <string name="sticker">Стикер</string>
+    <string name="claim">ПОЛУЧИТЬ</string>
+    <string name="claim_x2">Получить x2</string>
+    <string name="good_job">ХОРОШАЯ РАБОТА!!</string>
+    <string name="daily_reward">ЕЖЕДНЕВНАЯ НАГРАДА</string>
+    <string name="sign_in">Войти</string>
+    <string name="username">Имя пользователя</string>
+    <string name="google">Google</string>
+    <string name="your_password">Ваш пароль</string>
+    <string name="your_username">Ваше имя пользователя</string>
+    <string name="password">Пароль</string>
+    <string name="new_image">Новое изображение</string>
+    <string name="pokemon">Покемон</string>
+    <string name="shop">Магазин</string>
+    <string name="get">Получить</string>
+    <string name="fill">Заполнить</string>
+    <string name="find">Найти</string>
+    <string name="boom">Бум</string>
+    <string name="item">Предмет</string>
+    <string name="packages">Пакет</string>
+    <string name="pixel_art">Пиксель-арт</string>
+    <string name="daily_quest">Ежедневное задание</string>
+    <string name="daily_login">Ежедневный вход</string>
+    <string name="finish_3_pictures">Завершите 3 картинки</string>
+    <string name="unlock_2_pictures">Разблокируйте 2 картинки</string>
+    <string name="my_work">Моя работа</string>
+    <string name="daily_pictures">Ежедневные картинки</string>
+    <string name="create_image">Создать изображение</string>
+    <string name="library">Библиотека</string>
+    <string name="daily_pic">Ежедневная картинка</string>
+    <string name="create">Создать</string>
+    <string name="new_pack">Новый пакет</string>
+    <string name="all_pack">Все пакеты</string>
+    <string name="from_camera">С камеры</string>
+    <string name="done">Готово</string>
+    <string name="finish">Завершить</string>
+    <string name="rank">Рейтинг</string>
+    <string name="leaderboard">Таблица лидеров</string>
+    <string name="puzzles">Головоломки</string>
+
+</resources>

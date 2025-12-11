@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">確認</string>
+    <string name="cancel_dialog">キャンセル</string>
+    <string name="agree_dialog">同意する</string>
+    <string name="add_record">記録を追加</string>
+    <string name="attention">注意</string>
+    <string name="select_language">言語を選択</string>
+    <string name="next">次へ</string>
+    <string name="play_now">今すぐプレイ</string>
+    <string name="ok">OK</string>
+    <string name="started">開始する</string>
+    <string name="skip">スキップ</string>
+    <string name="permission_denied">権限を許可しない場合、このサービスを利用できません。\n\n[設定] > [権限] で権限を有効にしてください</string>
+    <string name="enter_name">名前を入力</string>
+    <string name="try_again">再試行</string>
+    <string name="save">保存</string>
+    <string name="save_post">投稿を保存</string>
+    <string name="agree">同意する</string>
+    <string name="method_picking">方法を選択</string>
+    <string name="camera">カメラ</string>
+    <string name="gallery">ギャラリー</string>
+    <string name="not_selected_image">画像が選択されていません</string>
+    <string name="log_out">ログアウト</string>
+    <string name="choose_image">画像を選択</string>
+    <string name="choose_time_req">時間を選択 *</string>
+    <string name="max_image">画像の最大数</string>
+    <string name="capture">撮影</string>
+    <string name="all">すべて</string>
+    <string name="for_you">あなたにおすすめ</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">おっと！エラーが発生しました</string>
+    <string name="common_error_message">エラーが発生しました。（%d）</string>
+    <string name="connection_error_message">接続エラー</string>
+    <string name="please_check_your_connection">インターネット接続を確認してください。</string>
+    <string name="token_expire">アクセス トークンの有効期限が切れました</string>
+    <string name="token_invalid">アクセス トークンが無効です</string>
+    <string name="connection_timeout">接続がタイムアウトしました</string>
+    <string name="notify_system_error">システムエラー</string>
+    <string name="default_error">おっと！エラーが発生しました。後でもう一度お試しください</string>
+    <string name="too_many_request_otp">規定回数以上入力しました。翌日にもう一度お試しください。</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">簡単にプレイ</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">ブースターで</string>
+    <string name="onboard_content_2">楽しく色塗り</string>
+    <string name="onboard_title_3">1000+ の画像</string>
+    <string name="onboard_content_3">ピクセルアート</string>
+    <string name="lucky_spin">ラッキースピン</string>
+    <string name="free">無料</string>
+    <string name="setting">設定</string>
+    <string name="sound">サウンド</string>
+    <string name="music">音楽</string>
+    <string name="vibration">バイブレーション</string>
+    <string name="frame">フレーム</string>
+    <string name="background">背景</string>
+    <string name="sticker">ステッカー</string>
+    <string name="claim">受け取る</string>
+    <string name="claim_x2">2倍受け取る</string>
+    <string name="good_job">よくできました!!</string>
+    <string name="daily_reward">毎日の報酬</string>
+    <string name="sign_in">サインイン</string>
+    <string name="username">ユーザー名</string>
+    <string name="google">Google</string>
+    <string name="your_password">パスワード</string>
+    <string name="your_username">ユーザー名</string>
+    <string name="password">パスワード</string>
+    <string name="new_image">新しい画像</string>
+    <string name="pokemon">ポケモン</string>
+    <string name="shop">ショップ</string>
+    <string name="get">取得</string>
+    <string name="fill">塗りつぶし</string>
+    <string name="find">探す</string>
+    <string name="boom">ブーム</string>
+    <string name="item">アイテム</string>
+    <string name="packages">パッケージ</string>
+    <string name="pixel_art">ピクセルアート</string>
+    <string name="daily_quest">デイリークエスト</string>
+    <string name="daily_login">毎日のログイン</string>
+    <string name="finish_3_pictures">3枚の絵を完成</string>
+    <string name="unlock_2_pictures">2枚の絵をアンロック</string>
+    <string name="my_work">マイワーク</string>
+    <string name="daily_pictures">毎日の絵</string>
+    <string name="create_image">画像を作成</string>
+    <string name="library">ライブラリ</string>
+    <string name="daily_pic">今日の絵</string>
+    <string name="create">作成</string>
+    <string name="new_pack">新しいパック</string>
+    <string name="all_pack">すべてのパック</string>
+    <string name="from_camera">カメラから</string>
+    <string name="done">完了</string>
+    <string name="finish">終了</string>
+    <string name="rank">ランク</string>
+    <string name="leaderboard">リーダーボード</string>
+    <string name="puzzles">パズル</string>
+
+</resources>

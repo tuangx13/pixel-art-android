@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rank_navigation"
+    app:startDestination="@id/rankFragment">
+
+    <fragment
+        android:id="@+id/rankFragment"
+        android:label="Rank"
+        tools:layout="@layout/fragment_rank"
+        android:name="com.codefun.pixelart.ui.rank.RankFragment" >
+        <deepLink app:uri="pixelart://rank" />
+    </fragment>
+
+</navigation>

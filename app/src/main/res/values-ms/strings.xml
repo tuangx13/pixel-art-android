@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">Sahkan</string>
+    <string name="cancel_dialog">Batal</string>
+    <string name="agree_dialog">Setuju</string>
+    <string name="add_record">Tambah Rekod</string>
+    <string name="attention">Perhatian</string>
+    <string name="select_language">Pilih bahasa</string>
+    <string name="next">Seterusnya</string>
+    <string name="play_now">Main Sekarang</string>
+    <string name="ok">OK</string>
+    <string name="started">MULA</string>
+    <string name="skip">Langkau</string>
+    <string name="permission_denied">Jika anda tidak membenarkan tahap, anda tidak boleh menggunakan perkhidmatan ini.\n\nSila aktifkan kebenaran di [Tetapan] > [Kebenaran]</string>
+    <string name="enter_name">Masukkan nama</string>
+    <string name="try_again">Cuba lagi</string>
+    <string name="save">Simpan</string>
+    <string name="save_post">Simpan Pos</string>
+    <string name="agree">Setuju</string>
+    <string name="method_picking">Kaedah pemilihan</string>
+    <string name="camera">Kamera</string>
+    <string name="gallery">Galeri</string>
+    <string name="not_selected_image">Tiada imej dipilih</string>
+    <string name="log_out">Log Keluar</string>
+    <string name="choose_image">Pilih imej</string>
+    <string name="choose_time_req">Pilih masa *</string>
+    <string name="max_image">Bilangan maksimum imej</string>
+    <string name="capture">Tangkap</string>
+    <string name="all">Semua</string>
+    <string name="for_you">Untuk Anda</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">Ups! Berlaku ralat</string>
+    <string name="common_error_message">Ralat berlaku. (%d)</string>
+    <string name="connection_error_message">Ralat sambungan</string>
+    <string name="please_check_your_connection">Sila semak sambungan internet anda.</string>
+    <string name="token_expire">Token akses telah tamat tempoh</string>
+    <string name="token_invalid">Token akses tidak sah</string>
+    <string name="connection_timeout">Masa sambungan tamat</string>
+    <string name="notify_system_error">Ralat Sistem</string>
+    <string name="default_error">Ups! Berlaku ralat. Sila cuba lagi kemudian</string>
+    <string name="too_many_request_otp">Anda telah melebihi bilangan percubaan yang ditetapkan. Sila cuba lagi esok.</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">Mudah dimainkan</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">Penggalak untuk</string>
+    <string name="onboard_content_2">mewarna yang menyeronokkan</string>
+    <string name="onboard_title_3">1000+ imej</string>
+    <string name="onboard_content_3">seni piksel</string>
+    <string name="lucky_spin">PUTARAN BERTUAH</string>
+    <string name="free">Percuma</string>
+    <string name="setting">Tetapan</string>
+    <string name="sound">Bunyi</string>
+    <string name="music">Muzik</string>
+    <string name="vibration">Getaran</string>
+    <string name="frame">Bingkai</string>
+    <string name="background">Latar Belakang</string>
+    <string name="sticker">Pelekat</string>
+    <string name="claim">TUNTUT</string>
+    <string name="claim_x2">Tuntut x2</string>
+    <string name="good_job">KERJA BAGUS!!</string>
+    <string name="daily_reward">GANJARAN HARIAN</string>
+    <string name="sign_in">Log masuk</string>
+    <string name="username">Nama pengguna</string>
+    <string name="google">Google</string>
+    <string name="your_password">Kata laluan anda</string>
+    <string name="your_username">Nama pengguna anda</string>
+    <string name="password">Kata laluan</string>
+    <string name="new_image">Imej baharu</string>
+    <string name="pokemon">Pokemon</string>
+    <string name="shop">Kedai</string>
+    <string name="get">Dapatkan</string>
+    <string name="fill">Isi</string>
+    <string name="find">Cari</string>
+    <string name="boom">Boom</string>
+    <string name="item">Item</string>
+    <string name="packages">Pakej</string>
+    <string name="pixel_art">Seni Piksel</string>
+    <string name="daily_quest">Misi Harian</string>
+    <string name="daily_login">Log masuk harian</string>
+    <string name="finish_3_pictures">Selesaikan 3 gambar</string>
+    <string name="unlock_2_pictures">Buka kunci 2 gambar</string>
+    <string name="my_work">Kerja Saya</string>
+    <string name="daily_pictures">Gambar harian</string>
+    <string name="create_image">Cipta imej</string>
+    <string name="library">Perpustakaan</string>
+    <string name="daily_pic">Gambar Harian</string>
+    <string name="create">Cipta</string>
+    <string name="new_pack">Pakej baharu</string>
+    <string name="all_pack">Semua pakej</string>
+    <string name="from_camera">Dari kamera</string>
+    <string name="done">Selesai</string>
+    <string name="finish">Tamat</string>
+    <string name="rank">Peringkat</string>
+    <string name="leaderboard">Papan Kedudukan</string>
+    <string name="puzzles">Teka-teki</string>
+
+</resources>

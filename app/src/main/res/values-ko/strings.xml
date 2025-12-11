@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">확인</string>
+    <string name="cancel_dialog">취소</string>
+    <string name="agree_dialog">동의</string>
+    <string name="add_record">기록 추가</string>
+    <string name="attention">주의</string>
+    <string name="select_language">언어 선택</string>
+    <string name="next">다음</string>
+    <string name="play_now">지금 플레이</string>
+    <string name="ok">확인</string>
+    <string name="started">시작하기</string>
+    <string name="skip">건너뛰기</string>
+    <string name="permission_denied">레벨에서 허용하지 않으면 이 서비스를 사용할 수 없습니다.\n\n[설정] > [권한]에서 권한을 활성화하세요.</string>
+    <string name="enter_name">이름 입력</string>
+    <string name="try_again">다시 시도</string>
+    <string name="save">저장</string>
+    <string name="save_post">게시물 저장</string>
+    <string name="agree">동의</string>
+    <string name="method_picking">선택 방법</string>
+    <string name="camera">카메라</string>
+    <string name="gallery">갤러리</string>
+    <string name="not_selected_image">선택된 이미지 없음</string>
+    <string name="log_out">로그아웃</string>
+    <string name="choose_image">이미지 선택</string>
+    <string name="choose_time_req">시간 선택 *</string>
+    <string name="max_image">최대 이미지 수</string>
+    <string name="capture">촬영</string>
+    <string name="all">전체</string>
+    <string name="for_you">추천</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">이런! 오류가 발생했습니다</string>
+    <string name="common_error_message">오류가 발생했습니다. (%d)</string>
+    <string name="connection_error_message">연결 오류</string>
+    <string name="please_check_your_connection">인터넷 연결을 확인하세요.</string>
+    <string name="token_expire">액세스 토큰이 만료되었습니다</string>
+    <string name="token_invalid">액세스 토큰이 유효하지 않습니다</string>
+    <string name="connection_timeout">연결 시간 초과</string>
+    <string name="notify_system_error">시스템 오류</string>
+    <string name="default_error">이런! 오류가 발생했습니다. 나중에 다시 시도해주세요</string>
+    <string name="too_many_request_otp">지정된 횟수를 초과했습니다. 다음 날 다시 시도하세요.</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">쉽게 플레이</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">부스터로</string>
+    <string name="onboard_content_2">재미있는 색칠</string>
+    <string name="onboard_title_3">1000개 이상의 이미지</string>
+    <string name="onboard_content_3">픽셀 아트</string>
+    <string name="lucky_spin">럭키 스핀</string>
+    <string name="free">무료</string>
+    <string name="setting">설정</string>
+    <string name="sound">사운드</string>
+    <string name="music">음악</string>
+    <string name="vibration">진동</string>
+    <string name="frame">프레임</string>
+    <string name="background">배경</string>
+    <string name="sticker">스티커</string>
+    <string name="claim">받기</string>
+    <string name="claim_x2">2배 받기</string>
+    <string name="good_job">잘했어요!!</string>
+    <string name="daily_reward">매일 보상</string>
+    <string name="sign_in">로그인</string>
+    <string name="username">사용자 이름</string>
+    <string name="google">구글</string>
+    <string name="your_password">비밀번호</string>
+    <string name="your_username">사용자 이름</string>
+    <string name="password">비밀번호</string>
+    <string name="new_image">새 이미지</string>
+    <string name="pokemon">포켓몬</string>
+    <string name="shop">상점</string>
+    <string name="get">받기</string>
+    <string name="fill">채우기</string>
+    <string name="find">찾기</string>
+    <string name="boom">붐</string>
+    <string name="item">아이템</string>
+    <string name="packages">패키지</string>
+    <string name="pixel_art">픽셀 아트</string>
+    <string name="daily_quest">일일 퀘스트</string>
+    <string name="daily_login">매일 로그인</string>
+    <string name="finish_3_pictures">사진 3개 완성</string>
+    <string name="unlock_2_pictures">사진 2개 잠금 해제</string>
+    <string name="my_work">내 작업</string>
+    <string name="daily_pictures">매일 사진</string>
+    <string name="create_image">이미지 만들기</string>
+    <string name="library">라이브러리</string>
+    <string name="daily_pic">오늘의 사진</string>
+    <string name="create">만들기</string>
+    <string name="new_pack">새 패키지</string>
+    <string name="all_pack">모든 패키지</string>
+    <string name="from_camera">카메라에서</string>
+    <string name="done">완료</string>
+    <string name="finish">끝내기</string>
+    <string name="rank">순위</string>
+    <string name="leaderboard">리더보드</string>
+    <string name="puzzles">퍼즐</string>
+
+</resources>

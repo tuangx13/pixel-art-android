@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <FrameLayout
+        android:id="@+id/frameColorBorder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_6sdp"
+        android:layout_marginTop="@dimen/_6sdp"
+        android:layout_marginBottom="@dimen/_6sdp"
+        android:background="@drawable/bg_color_picker_border"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_1sdp"
+        android:paddingTop="1dp"
+        android:paddingBottom="@dimen/_1sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:id="@+id/frameSelected"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_color_picker"
+            android:backgroundTint="@color/black"
+            android:elevation="@dimen/_50sdp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_ticked" />
+
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frameColorBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="@dimen/_1sdp"
+            android:background="@drawable/bg_color_picker"
+            android:paddingHorizontal="@dimen/_8sdp"
+            android:paddingVertical="@dimen/_8sdp">
+
+
+            <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                android:id="@+id/tvNumber"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_gravity="center"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:text="2"
+                android:textSize="@dimen/_16sdp" />
+
+        </FrameLayout>
+    </FrameLayout>
+
+    <com.codefun.pixelart.customView.SeekbarColor
+        android:id="@+id/sbColor"
+        android:layout_marginHorizontal="@dimen/_6sdp"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_6sdp"
+        android:layout_marginBottom="@dimen/_6sdp"
+        android:clickable="false"
+        android:focusable="false"
+        app:layout_constraintBottom_toBottomOf="@+id/frameColorBorder"
+        app:layout_constraintEnd_toEndOf="@+id/frameColorBorder"
+        app:layout_constraintStart_toStartOf="@+id/frameColorBorder" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

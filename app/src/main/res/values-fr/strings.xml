@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="confirm">Confirmer</string>
+    <string name="cancel_dialog">Annuler</string>
+    <string name="agree_dialog">Accepter</string>
+    <string name="add_record">Ajouter un enregistrement</string>
+    <string name="attention">Attention</string>
+    <string name="select_language">Choisir la langue</string>
+    <string name="next">Suivant</string>
+    <string name="play_now">Jouer maintenant</string>
+    <string name="ok">OK</string>
+    <string name="started">COMMENCER</string>
+    <string name="skip">Passer</string>
+    <string name="permission_denied">Si vous n’autorisez pas le niveau, vous ne pouvez pas utiliser ce service. \n\nVeuillez activer les autorisations dans [Paramètres] > [Autorisations]</string>
+    <string name="enter_name">Entrez le nom</string>
+    <string name="try_again">Réessayer</string>
+    <string name="save">Enregistrer</string>
+    <string name="save_post">Enregistrer la publication</string>
+    <string name="agree">Accepter</string>
+    <string name="method_picking">Méthode de sélection</string>
+    <string name="camera">Caméra</string>
+    <string name="gallery">Galerie</string>
+    <string name="not_selected_image">Aucune image sélectionnée</string>
+    <string name="log_out">Se déconnecter</string>
+    <string name="choose_image">Choisir une image</string>
+    <string name="choose_time_req">Choisir l’heure *</string>
+    <string name="max_image">Nombre maximum d’images</string>
+    <string name="capture">Capturer</string>
+    <string name="all">Tout</string>
+    <string name="for_you">Pour vous</string>
+
+    <!-- Error message -->
+    <string name="network_string_default_error">Oups ! Une erreur est survenue</string>
+    <string name="common_error_message">Une erreur est survenue. (%d)</string>
+    <string name="connection_error_message">Erreur de connexion</string>
+    <string name="please_check_your_connection">Veuillez vérifier votre connexion Internet.</string>
+    <string name="token_expire">Le jeton d’accès a expiré</string>
+    <string name="token_invalid">Le jeton d’accès est invalide</string>
+    <string name="connection_timeout">Délai de connexion dépassé</string>
+    <string name="notify_system_error">Erreur système</string>
+    <string name="default_error">Oups ! Une erreur est survenue. Veuillez réessayer plus tard</string>
+    <string name="too_many_request_otp">Vous avez dépassé le nombre de tentatives autorisées. Veuillez réessayer demain.</string>
+
+    <!-- Onboard -->
+    <string name="onboard_title_1">Facile à jouer</string>
+    <string name="onboard_content_1"></string>
+    <string name="onboard_title_2">Booster pour</string>
+    <string name="onboard_content_2">coloriage amusant</string>
+    <string name="onboard_title_3">Plus de 1000 images de</string>
+    <string name="onboard_content_3">pixel art</string>
+    <string name="lucky_spin">ROUE DE LA CHANCE</string>
+    <string name="free">Gratuit</string>
+    <string name="setting">Paramètres</string>
+    <string name="sound">Son</string>
+    <string name="music">Musique</string>
+    <string name="vibration">Vibration</string>
+    <string name="frame">Cadre</string>
+    <string name="background">Arrière-plan</string>
+    <string name="sticker">Autocollant</string>
+    <string name="claim">RÉCLAMER</string>
+    <string name="claim_x2">Réclamer x2</string>
+    <string name="good_job">BON TRAVAIL !!</string>
+    <string name="daily_reward">RÉCOMPENSE QUOTIDIENNE</string>
+    <string name="sign_in">Se connecter</string>
+    <string name="username">Nom d’utilisateur</string>
+    <string name="google">Google</string>
+    <string name="your_password">Votre mot de passe</string>
+    <string name="your_username">Votre nom d’utilisateur</string>
+    <string name="password">Mot de passe</string>
+    <string name="new_image">Nouvelle image</string>
+    <string name="pokemon">Pokémon</string>
+    <string name="shop">Boutique</string>
+    <string name="get">Obtenir</string>
+    <string name="fill">Remplir</string>
+    <string name="find">Trouver</string>
+    <string name="boom">Boom</string>
+    <string name="item">Objet</string>
+    <string name="packages">Paquet</string>
+    <string name="pixel_art">Pixel Art</string>
+    <string name="daily_quest">Quête quotidienne</string>
+    <string name="daily_login">Connexion quotidienne</string>
+    <string name="finish_3_pictures">Terminez 3 images</string>
+    <string name="unlock_2_pictures">Débloquez 2 images</string>
+    <string name="my_work">Mon travail</string>
+    <string name="daily_pictures">Images quotidiennes</string>
+    <string name="create_image">Créer une image</string>
+    <string name="library">Bibliothèque</string>
+    <string name="daily_pic">Image du jour</string>
+    <string name="create">Créer</string>
+    <string name="new_pack">Nouveau pack</string>
+    <string name="all_pack">Tous les packs</string>
+    <string name="from_camera">Depuis la caméra</string>
+    <string name="done">Terminé</string>
+    <string name="finish">Finir</string>
+    <string name="rank">Rang</string>
+    <string name="leaderboard">Classement</string>
+    <string name="puzzles">Puzzles</string>
+
+</resources>

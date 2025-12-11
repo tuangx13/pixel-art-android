@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_FFF0E0"
+    tools:context=".ui.onboard.OnboardFragment">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:background="@color/transparent"
+        app:layout_constraintBottom_toTopOf="@id/tvNext"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:layout_editor_absoluteX="0dp" />
+
+
+    <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+        android:id="@+id/tvNext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_12sdp"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:textColor="@color/color_FF6D4D"
+        android:fontFamily="@font/pay_tone_one"
+        android:gravity="center"
+        android:text="@string/next"
+        android:textSize="@dimen/_18sdp"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/_45sdp"
+        android:paddingVertical="@dimen/_12sdp"
+        app:layout_constraintBottom_toTopOf="@id/viewAdsNative"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewPager"/>
+
+
+    <View
+        android:id="@+id/viewAdsNative"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvNext" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

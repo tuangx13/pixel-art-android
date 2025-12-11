@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:id="@+id/llControl"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_13sdp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivSetting"
+            android:layout_width="@dimen/_32sdp"
+            android:layout_height="@dimen/_32sdp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_back" />
+    </LinearLayout>
+
+    <com.codefun.pixelart.customView.SeekBarAward
+        android:id="@+id/seekbar_coloring"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_32sdp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:clickable="false"
+        android:clipToPadding="false"
+        android:focusable="false"
+        android:max="100"
+        android:paddingTop="@dimen/_12sdp"
+        android:paddingBottom="@dimen/_12sdp"
+        android:progress="0"
+        android:progressDrawable="@drawable/custom_progress"
+        android:thumb="@drawable/ic_award"
+        android:thumbOffset="3dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/llControl"
+        app:layout_constraintEnd_toStartOf="@id/llCoinAll"
+        app:layout_constraintStart_toEndOf="@id/llControl"
+        app:layout_constraintTop_toTopOf="@id/llControl">
+
+    </com.codefun.pixelart.customView.SeekBarAward>
+
+    <LinearLayout
+        android:id="@+id/llCoinAll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_13sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:background="@drawable/bg_coin"
+        android:orientation="horizontal"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:src="@drawable/ic_coin" />
+
+        <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+            android:id="@+id/tvCoin"
+            android:layout_width="@dimen/_25sdp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginHorizontal="@dimen/_4sdp"
+            android:layout_marginVertical="@dimen/_5sdp"
+            android:fontFamily="@font/pay_tone_one"
+            android:gravity="center|start"
+            android:textColor="@color/color_F72501"
+            android:textSize="@dimen/_14sdp" />
+
+        <ImageView
+            android:id="@+id/ivAdd"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginEnd="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:src="@drawable/ic_add"
+            android:visibility="invisible" />
+    </LinearLayout>
+
+    <com.codefun.pixelart.customView.stickerview.StickerView
+        android:id="@+id/stickerView"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_300sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.codefun.pixelart.customView.CustomPixelView
+            android:id="@+id/pixelView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_300sdp" />
+    </com.codefun.pixelart.customView.stickerview.StickerView>
+
+    <LinearLayout
+        android:id="@+id/llSticker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/btnDownload"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_control_player"
+            android:orientation="horizontal"
+            android:paddingVertical="@dimen/_8sdp"
+            android:weightSum="5">
+
+            <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                android:id="@+id/tvFrame"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_item_control_player"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="@string/frame"
+                android:textSize="@dimen/_10sdp" />
+
+
+            <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                android:id="@+id/tvBackground"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_item_control_player"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="@string/background"
+                android:textSize="@dimen/_10sdp" />
+
+            <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                android:id="@+id/tvSticker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_item_control_player"
+                android:fontFamily="@font/pay_tone_one"
+                android:gravity="center"
+                android:paddingVertical="@dimen/_8sdp"
+                android:text="@string/sticker"
+                android:textSize="@dimen/_10sdp" />
+        </LinearLayout>
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btnDownload"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_5sdp"
+        android:layout_marginBottom="@dimen/_5sdp"
+        android:background="@drawable/bg_button"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_45sdp"
+        android:paddingVertical="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:layout_width="@dimen/_24sdp"
+            android:layout_height="@dimen/_24sdp"
+            android:src="@drawable/ic_download" />
+
+        <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+            android:id="@+id/tvGoogle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_4sdp"
+            android:fontFamily="@font/pay_tone_one"
+            android:gravity="center"
+            android:text="@string/download"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_18sdp" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

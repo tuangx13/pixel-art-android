@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Thanh nền -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/_10sdp" />
+            <size android:width="@dimen/_16sdp"
+                android:height="@dimen/_16sdp"/>
+            <solid android:color="#4DFFFFFF" /> <!-- màu nền nhạt -->
+        </shape>
+    </item>
+
+    <!-- Thanh tiến trình -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="@dimen/_10sdp" />
+                <size android:width="@dimen/_16sdp"
+                    android:height="@dimen/_16sdp"/>
+                <solid android:color="#FFFFFF" /> <!-- màu phần tiến trình -->
+            </shape>
+        </clip>
+    </item>
+</layer-list>

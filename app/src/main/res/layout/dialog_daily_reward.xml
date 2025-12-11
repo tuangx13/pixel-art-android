@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/bg_dialog_congratulations"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_20sdp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/bg_dialog_congratulations"
+        app:layout_constraintBottom_toTopOf="@+id/ivClose"
+        app:layout_constraintEnd_toEndOf="@+id/llBorderFrame"
+        app:layout_constraintStart_toStartOf="@+id/llBorderFrame"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:layout_marginBottom="-15dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvDialogSetting"
+        app:layout_constraintEnd_toEndOf="@+id/tvDialogSetting"
+        app:layout_constraintStart_toStartOf="@+id/tvDialogSetting"
+        android:layout_width="@dimen/_60sdp"
+        android:layout_height="@dimen/_60sdp"
+        android:src="@drawable/ic_treasure" />
+
+
+
+    <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+        android:id="@+id/tvDialogSetting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:elevation="@dimen/_35sdp"
+        android:fontFamily="@font/pay_tone_one"
+        android:text="@string/daily_reward"
+        android:textColor="@color/color_FDDB18"
+        android:textSize="@dimen/_23sdp"
+        app:layout_constraintBottom_toBottomOf="@+id/ivTitle"
+        app:layout_constraintEnd_toEndOf="@+id/ivTitle"
+        app:layout_constraintStart_toStartOf="@+id/ivTitle"
+        app:layout_constraintTop_toTopOf="@+id/ivTitle" />
+
+    <ImageView
+        android:id="@+id/ivTitle"
+        android:layout_width="@dimen/_200sdp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="-20dp"
+        android:adjustViewBounds="true"
+        android:elevation="@dimen/_30sdp"
+        android:src="@drawable/ic_title"
+        app:layout_constraintBottom_toTopOf="@id/llBorderFrame"
+        app:layout_constraintEnd_toEndOf="@id/llBorderFrame"
+        app:layout_constraintStart_toStartOf="@id/llBorderFrame" />
+
+    <FrameLayout
+        android:id="@+id/llBorderFrame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/border_frame_setting"
+        android:elevation="@dimen/_20sdp"
+        android:paddingBottom="@dimen/_4sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:id="@+id/frameSetting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/border_setting_fragment">
+
+            <LinearLayout
+                android:id="@+id/llSetting"
+                android:layout_width="@dimen/_250sdp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/_12sdp"
+                android:layout_marginTop="@dimen/_25sdp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/llSound"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_12sdp"
+                    android:background="@drawable/bg_daily_dialog"
+                    android:orientation="horizontal"
+                    android:padding="@dimen/_8sdp"
+                    android:weightSum="4">
+
+                    <ImageView
+                        android:layout_width="@dimen/_24sdp"
+                        android:layout_height="@dimen/_24sdp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_coin" />
+
+                    <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                        android:id="@+id/tvDailyLogin"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="@dimen/_2sdp"
+                        android:layout_weight="2.6"
+                        android:fontFamily="@font/pay_tone_one" />
+
+                    <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                        android:id="@+id/tvClaim"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_weight="1.4"
+                        android:background="@drawable/bg_text_dialog_reward"
+                        android:gravity="center"
+                        android:paddingHorizontal="@dimen/_14sdp"
+                        android:paddingVertical="@dimen/_8sdp"
+                        android:text="@string/claim" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/btnClaimDouble"
+                    style="@style/button_dialog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_20sdp"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/_45sdp"
+                    android:text="@string/next"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_18sdp"
+                    app:carbon_cornerRadius="@dimen/_12sdp">
+
+                    <ImageView
+                        android:layout_width="@dimen/_24sdp"
+                        android:layout_height="@dimen/_24sdp"
+                        android:src="@drawable/ic_video" />
+
+                    <com.codefun.pixelart.customView.GradientStrokeShadowTextView
+                        android:layout_marginStart="@dimen/_6sdp"
+                        android:id="@+id/tvClaimX2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@null"
+                        android:fontFamily="@font/pay_tone_one"
+                        android:text="@string/claim_x2"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/_18sdp"
+                     />
+
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </FrameLayout>
+    </FrameLayout>
+
+    <ImageView
+        android:id="@+id/ivClose"
+        android:layout_width="@dimen/_48sdp"
+        android:layout_height="@dimen/_48sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:src="@drawable/ic_cancel"
+        app:layout_constraintEnd_toEndOf="@+id/llBorderFrame"
+        app:layout_constraintStart_toStartOf="@+id/llBorderFrame"
+        app:layout_constraintTop_toBottomOf="@+id/llBorderFrame" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
